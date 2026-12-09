@@ -1,16 +1,14 @@
 # eco-government-command-center
 
-A typed command-center engine with explicit domain commands, validation, and an execution history.
-
-## Domain
-
-This repository implements public administration behavior around cases and process-step records.
+Offline Go operations engine for public-sector program, service, incident, and capacity visibility. `BuildOverview` validates cross-references and returns a deterministic operational snapshot; it does not persist or transmit constituent data.
 
 ## Run
 
 ```powershell
 go run ./cmd/demo
 ```
+
+The demo emits a JSON snapshot containing program and service activity, active incident counts (including critical incidents), and remaining capacity by resource.
 
 ## Validate
 
@@ -21,11 +19,9 @@ go test ./...
 go build ./...
 ```
 
-## Architecture
+## Project docs
 
-- Typed domain model
-- Explicit validation and invariants
-- Deterministic core logic
-- Command-line demonstration
-- Unit tests
-- GitHub Actions CI
+- [Architecture](docs/architecture.md)
+- [Project site](https://simoouahbighalinoa.github.io/eco-government-command-center/)
+
+The GitHub Pages workflow publishes `docs/` from `main`.
