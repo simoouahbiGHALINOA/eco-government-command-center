@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 🧭 🎛️ 📊 🧰 🥦 🦥 Government Command Center
+## 🌿 Government Command Center
 
-**About:** Go command center for public programs, services, incidents, and operational capacity
+**About 🧭:** Go command center for public programs, services, 🎛️ incidents, and operational capacity | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-government-command-center/](https://simoouahbighalinoa.github.io/eco-government-command-center/)
+📊 **Website:** [https://simoouahbighalinoa.github.io/eco-government-command-center/](https://simoouahbighalinoa.github.io/eco-government-command-center/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🥦
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦥 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
